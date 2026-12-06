@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://acarevo.com/sitemap.xml
+Sitemap: https://ac-tinium.com/sitemap.xml

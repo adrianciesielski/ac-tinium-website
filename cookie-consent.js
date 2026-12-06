@@ -1,5 +1,5 @@
 (() => {
-  const consentKey = "acarevo-analytics-consent";
+  const consentKey = "ac-tinium-analytics-consent";
   const measurementId = "G-9SXD7DHC29";
 
   const banner = document.getElementById("cookie-banner");
@@ -11,11 +11,11 @@
   }
 
   function loadAnalytics() {
-    if (window.acarevoAnalyticsLoaded) {
+    if (window.ac-tiniumAnalyticsLoaded) {
       return;
     }
 
-    window.acarevoAnalyticsLoaded = true;
+    window.ac-tiniumAnalyticsLoaded = true;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () {
       window.dataLayer.push(arguments);
@@ -64,7 +64,7 @@
 
   rejectButton.addEventListener("click", () => {
     localStorage.setItem(consentKey, "denied");
-    if (window.acarevoAnalyticsLoaded && window.gtag) {
+    if (window.ac-tiniumAnalyticsLoaded && window.gtag) {
       window.gtag("consent", "update", {
         analytics_storage: "denied",
         ad_storage: "denied",
@@ -73,7 +73,7 @@
       });
     }
     banner.hidden = true;
-    if (window.acarevoAnalyticsLoaded) {
+    if (window.ac-tiniumAnalyticsLoaded) {
       window.location.replace(window.location.pathname);
     } else if (settingsRequested) {
       window.history.replaceState({}, "", window.location.pathname);
