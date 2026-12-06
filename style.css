@@ -3576,3 +3576,82 @@ body.experience-page main > section {
     grid-row: 2;
   }
 }
+
+.projects-horizontal {
+  display: grid;
+  gap: 16px;
+  margin-top: 50px;
+}
+
+.project-row {
+  display: grid;
+  grid-template-columns: 56px minmax(240px, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 24px;
+  min-height: 130px;
+  padding: 28px 36px;
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  background: #fff;
+  color: #101927;
+}
+
+.project-row .card-number {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.project-row h3 {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+  color: #101927;
+}
+
+.project-row p {
+  grid-column: 3;
+  grid-row: 1;
+  margin: 0;
+  color: #5f6d7c;
+}
+
+@media (max-width: 760px) {
+  .project-row {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 12px 18px;
+  }
+
+  .project-row .card-number {
+    grid-row: 1 / span 2;
+  }
+
+  .project-row h3 {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .project-row p {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
+
+.project-tags {
+  grid-column: 2 / 4;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: 12px;
+}
+
+.project-tags span {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .project-tags {
+    grid-column: 2;
+  }
+}
